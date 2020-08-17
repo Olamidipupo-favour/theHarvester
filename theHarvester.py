@@ -4,12 +4,12 @@
 from platform import python_version
 import sys
 import asyncio
+from theHarvester import __main__
 
 if python_version()[0:3] < '3.7':
     print('\033[93m[!] Make sure you have Python 3.7+ installed, quitting.\n\n \033[0m')
     sys.exit(1)
 
-from theHarvester import __main__
 
 if __name__ == '__main__':
     platform = sys.platform
