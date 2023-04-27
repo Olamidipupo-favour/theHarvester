@@ -17,3 +17,5 @@ api-keys.yaml
 .DS_Store
 .venv
 .pyre
+config.bat
+node_modules

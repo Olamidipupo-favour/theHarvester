@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import lib.session
 from typing import Optional, Dict, List
 from theHarvester.discovery import *
 from theHarvester.discovery import dnssearch, takeover, shodansearch
